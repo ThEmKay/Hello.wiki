@@ -11,3 +11,13 @@ Im Quellcode sind beide zu finden unter **resources/values/strings.xml** - Dort 
 5. Spielplätze
 6. Sport
 7. Freies Internet
+
+### Städte und Ortschaften
+1. Alsfeld
+2. Lauterbach
+3. Romrod
+
+## Hello - Rabenau
+### Kategorien
+
+### Städte und Ortschaften
