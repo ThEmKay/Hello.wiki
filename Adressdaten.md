@@ -23,7 +23,9 @@ Die innerhalb der App verwendeten Adressdaten für **Ärzte** liegen im **JSON-F
         }
       ],
       "NEUER NAME EINER STADT ODER ORTSCHAFT": [
-
+        {
+          DATENSATZ
+        }
       ]
     }
 
