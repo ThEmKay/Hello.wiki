@@ -3,17 +3,29 @@ Diese Seite beschreibt das Format der Rohdaten, die in verschiedenen Bereichen d
 ## Orte
 ### doctors.json
 
-    {"alsfeld":
-    [
-      { "id":"1",
-        "title":"Jochen Müller",
-        "address":"Alicestaße 17",
-        "postal":"36304",
-        "location":"Alsfeld",
-        "phone":"(06631) 53 59",
-        "geo": [50.7507624, 9.265958],
-        "openhours":["08:00 - 12:00 & 17:30 - 18:30", "08:00 - 12:00", "-", "08:00 - 12:00 & 17:30 - 18:30", "08:00 - 12:00"],
-        "languages":["uk", "ru", "fr"]},
+Die innerhalb der App verwendeten Adressdaten für **Ärzte** liegen im **JSON-Format** vor und sind folgendermaßen strukturiert:
+
+    {
+      "NAME DER STADT ODER ORTSCHAFT": [
+        {
+          "id":"1",
+          "title":"Jochen Müller",
+          "address":"Alicestaße 17",
+          "postal":"36304",
+          "location":"Alsfeld",
+          "phone":"(06631) 53 59",
+          "geo": [50.7507624, 9.265958],
+          "openhours":["08:00 - 12:00 & 17:30 - 18:30", "08:00 - 12:00", "-", "08:00 - 12:00 & 17:30 - 18:30", "08:00 - 12:00"],
+          "languages":["uk", "ru", "fr"]
+        },
+        {
+          NEUER DATENSATZ
+        }
+      ],
+      "NEUER NAME EINER STADT ODER ORTSCHAFT": [
+
+      ]
+    }
 
 ### places.json
 
@@ -29,7 +41,8 @@ Die innerhalb der App verwendeten Adressdaten für **Orte** liegen ebenfalls im 
             "logo": "tafel",
             "free": 0,
             "postal": "36304",
-            "city": "Alsfeld"
+            "city": "Alsfeld",
+            "geo": [50.7507624, 9.265958],
           },
           {
              NEUER DATENSATZ
